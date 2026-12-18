@@ -1,5 +1,5 @@
 <!--
-  ANISH KUMAR PATEL | GitHub Profile README
+  ANISH KUMAR | GitHub Profile README
   Profile: anishkumar-1212
 -->
 
@@ -75,7 +75,7 @@ Helps candidates prepare with AI-generated questions, resume analysis and person
 </td>
 <td width="50%" valign="top">
 
-### ⚡ [CodeForge AI (ALTA)](https://github.com/anishkumar-1212/Alta-coding2)
+### ⚡ [CodeForge AI (ALTA)](https://github.com/anishkumar-1212/Alta-coding2) . [🌐 Live Demo](https://interview-iq-sable-three.vercel.app)(https://alta-dashboard-iota.vercel.app/)/)
 **Online Coding & Assessment Platform**
 
 Student and faculty dashboards, a programming problem set and secure online code execution with a queue-based judge pipeline.
@@ -166,7 +166,7 @@ Exploring personal knowledge retrieval and LLM-powered question answering over m
 <div align="center">
 
 <a href="https://leetcode.com/u/anishpate_03/">
-  <img src="https://leetcard.jacoblin.cool/anishpate_03?theme=dark&font=Baloo&ext=heatmap" width="80%" alt="LeetCode stats" />
+  <img src="https://leetcard.jacoblin.cool/anishpate_03?theme=dark&font=Baloo&ext=heatmap" width="50%" alt="LeetCode stats" />
 </a>
 
 </div>
