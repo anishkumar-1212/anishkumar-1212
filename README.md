@@ -5,10 +5,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:0F172A,50:312E81,100:0891B2&text=Anish%20Kumar%20Patel&fontColor=FFFFFF&fontSize=44&animation=fadeIn&fontAlignY=45&desc=Full%20Stack%20%C2%B7%20AI%20Engineering%20%C2%B7%20Open%20Source&descAlignY=68&descSize=16" width="100%" alt="Header banner" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:0F172A,50:312E81,100:0891B2&text=Anish%20Kumar&fontColor=FFFFFF&fontSize=48&animation=fadeIn&fontAlignY=45&desc=Full%20Stack%20%C2%B7%20AI%20Engineering%20%C2%B7%20Open%20Source&descAlignY=68&descSize=16" width="100%" alt="Header banner" />
 
 <a href="https://github.com/anishkumar-1212">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Building+intelligent+full-stack+applications;Exploring+Agentic+AI%2C+RAG+and+LLM+workflows;Solving+DSA+problems+in+C%2B%2B+every+day;Preparing+for+Google+Summer+of+Code+2027" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Building+intelligent+full-stack+applications;Exploring+Agentic+AI%2C+RAG+and+LLM+workflows;Solving+DSA+problems+in+C%2B%2B+every+day;Turning+ideas+into+working+software" alt="Typing animation" />
 </a>
 
 <br/>
@@ -30,10 +30,10 @@ I'm a **Computer Science & Engineering student at SAGE University, Indore**, foc
 const anish = {
   role: "Full Stack Developer & AI Enthusiast",
   education: "B.Tech CSE, SAGE University, Indore",
-  currentlyBuilding: ["AI interview platform", "Online coding & assessment platform", "RAG-based agents"],
+  currentlyBuilding: ["AI interview platform", "Online coding & assessment platform", "AI automation workflows"],
   currentlyLearning: ["LangChain", "RAG", "AI Agents", "Scalable backend systems"],
   practicing: "Data Structures & Algorithms in C++",
-  goal: "Contribute to open source and get selected for Google Summer of Code 2027",
+  goal: "Become a Software Engineer and build impactful products",
   funFact: "I ship projects first and polish them later 🚀",
 };
 ```
@@ -75,7 +75,7 @@ Helps candidates prepare with AI-generated questions, resume analysis and person
 </td>
 <td width="50%" valign="top">
 
-### ⚡ [CodeForge AI (ALTA)](https://github.com/anishkumar-1212/Alta-coding2) . [🌐 Live Demo](https://interview-iq-sable-three.vercel.app)(https://alta-dashboard-iota.vercel.app/)/)
+### ⚡ [CodeForge AI (ALTA)](https://github.com/anishkumar-1212/Alta-coding2)
 **Online Coding & Assessment Platform**
 
 Student and faculty dashboards, a programming problem set and secure online code execution with a queue-based judge pipeline.
@@ -112,77 +112,7 @@ Classifies incoming emails, summarizes them, detects priority and drafts context
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 [Agentic AI Portfolio](https://github.com/anishkumar-1212/Agentic-AI-Portfolio)
-**Personal Developer Portfolio**
-
-A responsive portfolio showcasing my development journey, projects and interest in Agentic AI.
-
-`React` `TypeScript` `Vite` `CSS`
-
-[📂 Repository](https://github.com/anishkumar-1212/Agentic-AI-Portfolio) · [🌐 Live Portfolio](https://agentic-ai-portfolio-lovat.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔍 [Personal RAG Agent](https://github.com/anishkumar-1212/personal-rag-agent)
-**Retrieval-Augmented Generation**
-
-Exploring personal knowledge retrieval and LLM-powered question answering over my own documents.
-
-`Python` `RAG` `LLMs`
-
-[📂 Repository](https://github.com/anishkumar-1212/personal-rag-agent)
-
-</td>
-</tr>
 </table>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anishkumar-1212&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anishkumar-1212&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=anishkumar-1212&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anishkumar-1212&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
-
-</div>
-
----
-
-## 🧩 LeetCode Journey
-
-<div align="center">
-
-<a href="https://leetcode.com/u/anishpate_03/">
-  <img src="https://leetcard.jacoblin.cool/anishpate_03?theme=dark&font=Baloo&ext=heatmap" width="50%" alt="LeetCode stats" />
-</a>
-
-</div>
-
-<br/>
-
-| 🏅 Highlights | |
-| :--- | :--- |
-| **Problems Solved** | 105+ |
-| **Language** | C++ |
-| **Badges** | 🎖️ 50 Days Badge 2026 · 🎖️ 100 Days Badge 2026 |
-| **Advanced topics** | Dynamic Programming, Monotonic Stack, Divide and Conquer |
-| **Intermediate topics** | Hash Table, Binary Search, Math |
-| **Core strengths** | Array, Two Pointers, Linked List |
-
-> Consistency over intensity. Showing up every day is the whole strategy. 🔥
 
 ---
 
@@ -193,7 +123,6 @@ Exploring personal knowledge retrieval and LLM-powered question answering over m
 | 🌐 **Full Stack** | Building production-ready applications end to end |
 | 🤖 **AI Engineering** | RAG pipelines, LLM integrations and agentic workflows |
 | 🧮 **DSA** | Daily LeetCode practice in C++ |
-| 🌍 **Open Source** | Contributing and preparing for **GSoC 2027** |
 | ⚙️ **Backend** | APIs, authentication, queues and scalable systems |
 
 ---
